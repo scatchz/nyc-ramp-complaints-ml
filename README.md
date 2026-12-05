@@ -48,7 +48,7 @@ Requires Python 3.15.
 
 ## How to run
 
-**Notebook:** open `pedestrian_ramp_analysis.ipynb` in Jupyter or VS Code and run all cells (about 5 minutes, mostly the grid search). It creates `model.pkl` and `data/clean_ramp_complaints.csv`.
+**Notebook:** open `app.ipynb` in Jupyter or VS Code and run all cells (about 5 minutes, mostly the grid search). It creates `model.pkl` and `data/clean_ramp_complaints.csv`.
 
 **Streamlit app:**
 ```
