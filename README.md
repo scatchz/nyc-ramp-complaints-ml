@@ -62,6 +62,17 @@ The app opens at http://localhost:8501 and has five pages:
 - **Evaluation:** the final model on the test set (metrics, confusion matrix, ROC curve, feature importance)
 - **Prediction:** enter a new complaint and get a prediction
 
+**Docker:**
+
+The app can also run in a Docker container, with the same Python and package versions as above:
+
+```
+docker build -t nyc-ramp-app .
+docker run -p 8501:8501 nyc-ramp-app
+```
+
+Then open http://localhost:8501 in the browser.
+
 ## Method
 
 - Cleaning: removed rows without an outcome, duplicates and contradicting records, fixed invalid values, and removed leakage columns that are only filled in after the decision
